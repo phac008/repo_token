@@ -1,0 +1,8 @@
+site_name: "rt"
+site_description: "rt"
+
+nav:
+  - Introduction: index.md
+
+plugins:
+  - techdocs-core
